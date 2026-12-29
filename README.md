@@ -1,18 +1,22 @@
-[![Полутон 4.3.4 для Windows x64. Сначала суть. Потом детали.](docs/media/cover.png)](https://cj-isus.github.io/poluton-app/)
+[![Полутон 4.3.5 для Windows x64. Сначала суть. Потом детали.](docs/media/cover.png)](https://cj-isus.github.io/poluton-app/)
 
 # Полутон для Windows
 
 Задайте вопрос текстом или голосом, приложите снимок экрана или документ. В режиме двух ответов одна модель формулирует короткую подсказку, пока вторая готовит подробный разбор. Если подробности готовы раньше, Полутон показывает их сразу.
 
-**[Скачать Полутон 4.3.4 для Windows x64 · ZIP, 227 МБ](https://github.com/cj-isus/poluton-app/releases/download/v4.3.4/Poluton-4.3.4-windows-x64.zip)**
+**[Скачать Полутон 4.3.5 для Windows x64 · ZIP, 227 МБ](https://github.com/cj-isus/poluton-app/releases/download/v4.3.5/Poluton-4.3.5-windows-x64.zip)**
 
-[Попробовать демо](https://cj-isus.github.io/poluton-app/#demo) · [Первый запуск](https://cj-isus.github.io/poluton-app/#start) · [Памятка на А4](https://cj-isus.github.io/poluton-app/media/keys.pdf) · [О выпуске](https://github.com/cj-isus/poluton-app/releases/tag/v4.3.4)
+[Попробовать демо](https://cj-isus.github.io/poluton-app/#demo) · [Первый запуск](https://cj-isus.github.io/poluton-app/#start) · [Памятка на А4](https://cj-isus.github.io/poluton-app/media/keys.pdf) · [О выпуске](https://github.com/cj-isus/poluton-app/releases/tag/v4.3.5)
 
 ## Как запустить
 
-1. Скачайте **Poluton-4.3.4-windows-x64.zip**. В Проводнике выберите «Извлечь всё». Закройте предыдущую версию и откройте **Poluton.exe**. Оставьте папки `voice`, `lab` и `licenses` рядом с программой.
+1. Скачайте **Poluton-4.3.5-windows-x64.zip**. В Проводнике выберите «Извлечь всё». Закройте предыдущую версию и откройте **Poluton.exe**. Оставьте папки `voice`, `lab` и `licenses` рядом с программой.
 2. Нажмите <kbd>Ctrl</kbd> + <kbd>,</kbd> (запятая), откройте «Аккаунт» и выберите способ подключения. Сохраните настройки через <kbd>Ctrl</kbd> + <kbd>S</kbd>.
 3. Введите «Чем выручка отличается от прибыли?» и нажмите <kbd>Ctrl</kbd> + <kbd>Enter</kbd>. Обычный <kbd>Enter</kbd> добавляет строку.
+
+**Как вернуть окно.** В новом профиле Полутон открывается без кнопки на панели задач. Чтобы вернуть окно, нажмите на значок попугая рядом с часами или снова запустите **Poluton.exe**. Значок может быть под стрелкой рядом с часами.
+
+Чтобы включить кнопку, откройте настройки **Ctrl + ,**, перейдите в раздел «Окно» и отметьте «Кнопка на панели задач после перезапуска». Сохраните изменения через **Ctrl + S** и перезапустите Полутон. При обновлении Полутон сохраняет прежнее значение этой настройки.
 
 | Как хотите работать | Что понадобится |
 | --- | --- |
@@ -45,16 +49,16 @@
 <details>
 <summary><b>Как проверить архив и что делать, если программа не запускается</b></summary>
 
-У исполняемого файла нет цифровой подписи. Скачивайте ZIP со [страницы выпуска](https://github.com/cj-isus/poluton-app/releases/tag/v4.3.4). В папке загрузки выполните в PowerShell
+У исполняемого файла нет цифровой подписи. Скачивайте ZIP со [страницы выпуска](https://github.com/cj-isus/poluton-app/releases/tag/v4.3.5). В папке загрузки выполните в PowerShell
 
 ```powershell
-Get-FileHash .\Poluton-4.3.4-windows-x64.zip -Algorithm SHA256
+Get-FileHash .\Poluton-4.3.5-windows-x64.zip -Algorithm SHA256
 ```
 
 SHA-256 архива
 
 ```text
-e50d1a71e435ed2cd6c304da409a4fdf4f5b62ee5bd8a0d89486467e2ef1962e
+246be51c7dd367d74a017cbdb6fdaf9c5d63313ab40063472a96680e22622beb
 ```
 
 При несовпадении контрольной суммы не запускайте файл.
@@ -65,6 +69,6 @@ e50d1a71e435ed2cd6c304da409a4fdf4f5b62ee5bd8a0d89486467e2ef1962e
 
 ## Что находится в репозитории
 
-Здесь размещены сайт и инструкции. **В разделе Releases выбирайте файл Poluton-4.3.4-windows-x64.zip**. Автоматические архивы GitHub с названием «Source code» содержат только файлы сайта и документацию.
+Здесь размещены сайт и инструкции. **В разделе Releases выбирайте файл Poluton-4.3.5-windows-x64.zip**. Автоматические архивы GitHub с названием «Source code» содержат только файлы сайта и документацию.
 
 [Сообщить о проблеме](https://github.com/cj-isus/poluton-app/issues/new) · Перед публикацией уберите из описания и скриншотов личные данные, переписку и ключи.

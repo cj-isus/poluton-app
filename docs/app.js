@@ -166,6 +166,13 @@ function setupConnection() {
     });
   });
   function useAnchor() {
+    const question = document.getElementById(location.hash.slice(1))?.closest(".questions details");
+    if (question) {
+      question.open = true;
+      question.scrollIntoView({block:"start", behavior:"instant"});
+      $("summary", question).focus({preventScroll:true});
+      return;
+    }
     const i = panels.findIndex(panel => "#" + panel.id === location.hash);
     if (i < 0) return;
     select(i);
@@ -174,7 +181,7 @@ function setupConnection() {
   }
   select(0);
   window.addEventListener("hashchange", useAnchor);
-  $$(".questions a[href^='#']").forEach(link => link.addEventListener("click", () => {
+  $$(".questions a[href^='#'], .steps a[href^='#']").forEach(link => link.addEventListener("click", () => {
     if (location.hash === link.hash) useAnchor();
   }));
   if (location.hash) requestAnimationFrame(useAnchor);
