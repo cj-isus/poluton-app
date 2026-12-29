@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090815">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <title>Полутон для Windows — ИИ-помощник для текста, голоса и снимков экрана</title>
+  <meta name="description" content="Задайте вопрос голосом или с клавиатуры. Полутон покажет суть, пока готовятся подробности. Скачайте версию 4.3.4 для Windows x64 и подключите свою модель.">
+  <link rel="canonical" href="https://cj-isus.github.io/poluton-app/">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Полутон — сначала суть, потом детали">
+  <meta property="og:description" content="Компактный ИИ-помощник для Windows. Текст, голос и снимки экрана. Инструкция и загрузка версии 4.3.4.">
+  <meta property="og:url" content="https://cj-isus.github.io/poluton-app/">
+  <meta property="og:image" content="https://cj-isus.github.io/poluton-app/media/cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Белый какаду на лиловой клавише Enter. Полутон для Windows.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="media/icon.svg">
+  <link rel="preload" as="font" href="media/onest.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v11m-4.5-4.5L12 14l4.5-4.5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M6 18 18 6H7m11 0v11"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5.8 4.9c0-1.6 1.67-2.5 3-1.7l11 7.1c1.27.8 1.27 2.6 0 3.4l-11 7.1c-1.33.8-3-.1-3-1.7Z"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+    <symbol id="i-windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h9v9H2zM13 2h9v9h-9zM2 13h9v9H2zM13 13h9v9h-9z"/></symbol>
+    <symbol id="i-graph" viewBox="0 0 24 24"><path d="M3 18 10 11l4 4 7-9M15 6h6v6"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M4 19v-3.5L16.8 2.7a1.55 1.55 0 0 1 2.2 0l2.3 2.4a1.55 1.55 0 0 1 0 2L8.5 20H4zm11-14 4 4M13 20h8"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M16 5V4a2 2 0 0 0-2-2H5a3 3 0 0 0-3 3v9a2 2 0 0 0 2 2h1"/></symbol>
+    <symbol id="i-tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16m-8-8v16"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="i-retry" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 1.4 6M4 5v6h6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.9"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 6 5 9.5 8 11 3-1.5 8-5 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1.1a11.1 11.1 0 0 0-3.5 21.63c.56.1.76-.24.76-.53v-2.07c-3.1.68-3.75-1.31-3.75-1.31-.5-1.3-1.23-1.64-1.23-1.64-1.01-.7.08-.68.08-.68 1.12.08 1.7 1.14 1.7 1.14.99 1.7 2.6 1.21 3.24.92.1-.71.39-1.21.7-1.48-2.47-.29-5.06-1.24-5.06-5.51 0-1.21.43-2.21 1.14-2.99-.12-.28-.5-1.41.11-2.94 0 0 .93-.3 3.06 1.14a10.6 10.6 0 0 1 5.56 0c2.12-1.44 3.06-1.14 3.06-1.14.6 1.53.22 2.66.11 2.94a4.3 4.3 0 0 1 1.14 2.99c0 4.28-2.6 5.22-5.07 5.5.4.34.75 1.02.75 2.08v3.05c0 .3.2.64.77.53A11.1 11.1 0 0 0 12 1.1Z"/></symbol>
+  </svg>
+  <header class="wrap header">
+    <div class="identity"><a class="wordmark" href="#top" aria-label="Полутон, в начало"><img width="44" height="42" src="media/mark.svg" alt=""><span>Полутон</span></a><a class="version" href="https://github.com/cj-isus/poluton-app/releases/tag/v4.3.4" aria-label="Что входит в версию 4.3.4">4.3.4</a></div>
+    <nav id="menu" aria-label="Разделы">
+      <a href="#demo">Демо</a><a href="#start">Установка</a><a href="#screens">Интерфейс</a><a href="#keys">Клавиши</a><a href="#faq">Вопросы</a>
+    </nav>
+    <a class="github" href="https://github.com/cj-isus/poluton-app"><svg aria-hidden="true" class="icon"><use href="#i-github"></use></svg> GitHub <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a>
+    <button type="button" class="mobile-nav js" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu"><svg aria-hidden="true" class="icon"><use href="#i-menu"></use></svg><svg aria-hidden="true" class="icon"><use href="#i-close"></use></svg></button>
+  </header>
+  <main id="content">
+    <section class="intro" aria-labelledby="headline">
+      <div class="wrap hero">
+        <div class="illustration"><img src="media/hero.webp" width="1536" height="1024" fetchpriority="high" alt="Белый какаду с мятным крылом сидит на клавише Enter"></div>
+        <div class="pitch">
+          <p class="eyebrow platform"><svg aria-hidden="true" class="icon"><use href="#i-windows"></use></svg> ИИ-помощник для Windows</p>
+          <h1 id="headline">Сначала суть.<br><span>Потом детали.</span></h1>
+          <p class="lead">Напишите вопрос, произнесите его или приложите скриншот. Полутон покажет короткий ответ, пока готовится подробный разбор.</p>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/cj-isus/poluton-app/releases/download/v4.3.4/Poluton-4.3.4-windows-x64.zip"><svg aria-hidden="true" class="icon"><use href="#i-download"></use></svg> <span class="normal-action">Скачать для Windows</span><span class="compact-action">Скачать ZIP</span></a>
+            <a class="button secondary" id="try" href="#demo"><svg aria-hidden="true" class="icon"><use href="#i-play"></use></svg> <span>Смотреть демо</span></a>
+          </div>
+          <div class="facts"><span>Windows x64</span><span>ZIP, <span class="filesize">227 МБ</span></span><a href="#start">Как установить <svg aria-hidden="true" class="icon"><use href="#i-next"></use></svg></a></div>
+          <button type="button" class="phone-copy text-action js" data-copy="https://cj-isus.github.io/poluton-app/"><svg aria-hidden="true" class="icon"><use href="#i-copy"></use></svg> Скопировать ссылку для ПК</button>
+        </div>
+      </div>
+    </section>
+    <section id="demo" class="wrap split demo section" aria-labelledby="demo-title">
+      <div class="demo-copy">
+        <p class="eyebrow"><span class="led"></span> Интерактивный пример</p>
+        <h2 id="demo-title">Полутон в деле</h2>
+        <p class="body-lg js">Выберите задачу. Чтобы повторить показ, нажмите <kbd>Ctrl</kbd> + <kbd>Enter</kbd> или кнопку со стрелкой в строке вопроса.</p>
+        <div class="example-list js" role="group" aria-label="Выберите пример">
+          <button type="button" class="choice" aria-pressed="true" data-sample="0"><svg aria-hidden="true" class="icon"><use href="#i-graph"></use></svg>Расчёт</button>
+          <button type="button" class="choice" aria-pressed="false" data-sample="1"><svg aria-hidden="true" class="icon"><use href="#i-note"></use></svg>Письмо</button>
+          <button type="button" class="choice" aria-pressed="false" data-sample="2"><svg aria-hidden="true" class="icon"><use href="#i-code"></use></svg>Код</button>
+        </div>
+        <p class="explain">Ответы в демо подготовлены заранее. Сайт не отправляет запросы к модели.</p>
+      </div>
+      <div class="stage">
+        <div class="sample" id="sample" aria-label="Пример ответа" role="group">
+          <div class="query-bar">
+            <img width="28" height="27" src="media/mark.svg" alt="">
+            <p id="question">Конверсия выросла с 4% до 5%. На сколько?</p>
+            <button type="button" class="send js" aria-label="Показать ответ" title="Показать ответ"><svg aria-hidden="true" class="icon"><use href="#i-up"></use></svg><svg aria-hidden="true" class="icon"><use href="#i-stop"></use></svg></button>
+          </div>
+          <div class="result" aria-live="polite" aria-atomic="true">
+            <div class="waiting" hidden><span class="dots"><i></i><i></i><i></i></span> Готовлю ответ</div>
+            <article data-answer="0">
+              <h3>Рост на 1 п. п., или на <em>25%</em>.</h3>
+              <div class="explanation"><p>Раньше из 100 посетителей покупали четверо. Теперь покупают пятеро.</p>
+                <div class="bars"><div>Было <i></i><b>4%</b></div><div>Стало <i></i><b>5%</b></div></div>
+                <p class="math">(5 − 4) / 4 × 100 = <em>25%</em></p></div>
+            </article>
+            <article data-answer="1" hidden>
+              <h3>Предложите <em>конкретное время</em>.</h3>
+              <div class="explanation"><p>«Лена, привет! Сможем сегодня встретиться в 16:00 вместо 14:00? К четырём у меня уже будут цифры за неделю. Если неудобно, давай выберем другое время».</p><p>Коллега сразу видит новое время и понимает, зачем переносить встречу.</p></div>
+            </article>
+            <article data-answer="2" hidden>
+              <h3>В среднем <em>15 заказов</em> в день.</h3>
+              <div class="explanation"><pre><code>orders = [12, 14, 19]
+print(sum(orders) / len(orders))</code></pre><p>За три дня оформили 45 заказов. Чтобы получить среднее за день, делим 45 на 3.</p></div>
+            </article>
+            <div class="pending" hidden><span class="dots"><i></i><i></i><i></i></span> Готовлю подробности</div>
+          </div>
+        </div>
+        <div class="demo-controls js">
+          <button type="button" class="again"><svg aria-hidden="true" class="icon"><use href="#i-retry"></use></svg> <span>Показать по шагам</span></button>
+          <button type="button" class="copy-answer"><svg aria-hidden="true" class="icon"><use href="#i-copy"></use></svg> Скопировать ответ</button>
+        </div>
+      </div>
+    </section>
+    <section id="start" class="wrap section ruled start" aria-labelledby="setup-title">
+      <h2 id="setup-title">Первый запуск</h2>
+      <div class="setup-grid">
+        <ol class="steps">
+          <li>
+            <h3>Распакуйте архив</h3>
+            <p><a class="ink" href="https://github.com/cj-isus/poluton-app/releases/download/v4.3.4/Poluton-4.3.4-windows-x64.zip">Скачайте ZIP</a> и выберите в Проводнике «Извлечь всё». Откройте <strong>Poluton.exe</strong>. Оставьте рядом папки <code>voice</code>, <code>lab</code> и <code>licenses</code>.</p>
+            <details class="verify">
+              <summary><svg aria-hidden="true" class="icon"><use href="#i-check"></use></svg> Как проверить файл</summary>
+              <div>
+                <p>У программы нет цифровой подписи. Скачивайте архив со <a class="ink" href="https://github.com/cj-isus/poluton-app/releases/tag/v4.3.4">страницы выпуска</a>. Откройте PowerShell в папке с ZIP, выполните команду и сравните поле Hash с SHA-256 ниже.</p>
+                <code id="verify-command">Get-FileHash .\Poluton-4.3.4-windows-x64.zip -Algorithm SHA256</code>
+                <button class="text-action js" type="button" data-from="verify-command"><svg aria-hidden="true" class="icon"><use href="#i-copy"></use></svg> Скопировать команду</button>
+                <p class="digest-label">SHA-256 для ZIP</p><code id="digest">e50d1a71e435ed2cd6c304da409a4fdf4f5b62ee5bd8a0d89486467e2ef1962e</code>
+                <p>Регистр букв не важен. Если значения различаются, не запускайте программу.</p>
+              </div>
+            </details>
+          </li>
+          <li><h3>Подключите модель</h3>
+            <p>Нажмите <kbd>Ctrl</kbd> + <kbd>,</kbd> (запятая) и откройте «Аккаунт». Выберите способ подключения и сохраните настройки через <kbd>Ctrl</kbd> + <kbd>S</kbd>.</p>
+          </li>
+          <li><h3>Задайте первый вопрос</h3>
+            <p>Введите «Чем выручка отличается от прибыли?» и нажмите <kbd>Ctrl</kbd> + <kbd>Enter</kbd>. Обычный <kbd>Enter</kbd> перенесёт текст на новую строку.</p>
+          </li>
+        </ol>
+        <div class="connection">
+          <h3>Способ подключения</h3>
+          <div class="switch js" aria-label="Выберите способ подключения">
+            <button type="button" id="via-chatgpt" aria-controls="chatgpt">ChatGPT</button>
+            <button type="button" id="via-api" aria-controls="api">Свой API</button>
+            <button type="button" id="via-local" aria-controls="local">Локально</button>
+          </div>
+          <div id="chatgpt" class="tab-panel">
+            <h4>Если вы пользуетесь ChatGPT</h4>
+            <ol><li>Установите актуальный <a href="https://developers.openai.com/codex/cli/">клиент Codex</a> и <a href="https://learn.chatgpt.com/docs/auth">войдите через ChatGPT</a> под своей учётной записью.</li>
+              <li>В разделе «Аккаунт» выберите <b>ChatGPT · Codex</b>. Если нужно, нажмите «Войти» и завершите вход в браузере.</li>
+              <li>Нажмите «Проверить». Когда появится «Подключено», сохраните настройки.</li></ol>
+            <p class="note">Нужен доступ к Codex на вашем аккаунте. Доступные модели и лимиты зависят от тарифа.</p>
+          </div>
+          <div id="api" class="tab-panel">
+            <h4>Если у вас есть ключ API</h4>
+            <ol><li>В разделе «Аккаунт» выберите <b>Свой API · Chat Completions</b>.</li>
+              <li>Укажите полный HTTPS-адрес сервиса с путём <code>/v1/chat/completions</code> и идентификатор модели.</li>
+              <li>Вставьте ключ в поле «Ключ на текущий сеанс» и сохраните настройки.</li></ol>
+            <p class="note">После закрытия приложения ключ нужно ввести заново. Запросы оплачиваются по условиям вашего провайдера.</p>
+          </div>
+          <div id="local" class="tab-panel">
+            <h4>Если модель запущена на вашем ПК</h4>
+            <ol><li>Загрузите модель и запустите локальный сервер в <a href="https://lmstudio.ai/docs/developer/openai-compat">LM Studio</a> или <a href="https://docs.ollama.com/api/openai-compatibility">Ollama</a>.</li>
+              <li>В разделе «Аккаунт» выберите <b>Свой API · Chat Completions</b>. Нажмите кнопку своего сервера, чтобы подставить адрес.</li>
+              <li>Сверьте порт и укажите точное имя загруженной модели. Если сервер требует ключ, введите его. Сохраните настройки.</li></ol>
+            <p class="note">Стандартные порты — 1234 для LM Studio и 11434 для Ollama. Для работы с изображениями нужна модель с поддержкой зрения.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section ruled gallery" id="screens" aria-labelledby="inside">
+      <div class="section-head">
+        <h2 id="inside">Внутри Полутона</h2>
+        <div class="moves js">
+          <button type="button" class="circle previous" aria-label="Предыдущий экран"><svg aria-hidden="true" class="icon"><use href="#i-prev"></use></svg></button>
+          <button type="button" class="circle next" aria-label="Следующий экран"><svg aria-hidden="true" class="icon"><use href="#i-next"></use></svg></button>
+        </div>
+      </div>
+      <ul class="reel" tabindex="0" aria-label="Экраны приложения">
+        <li>
+          <a href="media/walk.mp4" class="screen" aria-label="Посмотреть видео прогулки какаду">
+            <img width="560" height="390" src="media/walk.png" alt="Какаду на первой строке ответа о росте конверсии" loading="lazy">
+            <span class="screen-tool"><svg aria-hidden="true" class="icon"><use href="#i-play"></use></svg> 0:13</span>
+          </a>
+          <h3>Прогулка какаду</h3>
+          <p>Через 12 секунд бездействия какаду выходит на прогулку. Нажмите клавишу в окне, и он вернётся к краю строки.</p>
+        </li>
+        <li>
+          <a href="media/models.png" class="screen" aria-label="Увеличить экран «Две модели для одного вопроса»">
+            <img width="766" height="565" src="media/models.png" alt="Назначение моделей для короткого ответа и подробного разбора" loading="lazy">
+            <span class="screen-tool"><svg aria-hidden="true" class="icon"><use href="#i-expand"></use></svg></span>
+          </a>
+          <h3>Две модели для одного вопроса</h3>
+          <p>Выберите, какая модель отвечает кратко, а какая даёт подробный разбор. Выбор моделей зависит от аккаунта.</p>
+        </li>
+        <li>
+          <a href="media/knowledge.png" class="screen" aria-label="Увеличить экран «Поиск по документам»">
+            <img width="766" height="565" src="media/knowledge.png" alt="Поиск слова «конверсия» в файле с метриками подписки" loading="lazy">
+            <span class="screen-tool"><svg aria-hidden="true" class="icon"><use href="#i-expand"></use></svg></span>
+          </a>
+          <h3>Поиск по документам</h3>
+          <p>Добавьте PDF, DOCX, TXT, MD или CSV. Сначала проверьте поиск, чтобы увидеть, какие отрывки получит модель.</p>
+        </li>
+        <li>
+          <a href="media/voice.png" class="screen" aria-label="Увеличить экран «Микрофон и системный звук»">
+            <img width="766" height="565" src="media/voice.png" alt="Выбор основного источника звука и проверка микрофона" loading="lazy">
+            <span class="screen-tool"><svg aria-hidden="true" class="icon"><use href="#i-expand"></use></svg></span>
+          </a>
+          <h3>Микрофон и системный звук</h3>
+          <p>Выберите источник звука и проверьте уровень микрофона. Диктовка включается через Ctrl + F8.</p>
+        </li>
+        <li>
+          <a href="media/prompt.png" class="screen" aria-label="Увеличить экран «Свой стиль ответа»">
+            <img width="766" height="565" src="media/prompt.png" alt="Редактор пользовательской инструкции для анализа показателей" loading="lazy">
+            <span class="screen-tool"><svg aria-hidden="true" class="icon"><use href="#i-expand"></use></svg></span>
+          </a>
+          <h3>Свой стиль ответа</h3>
+          <p>Сохраните правило, например «Начинай с вывода, затем покажи расчёт». Выберите его для нужной задачи.</p>
+        </li>
+        <li>
+          <a href="media/context.png" class="screen" aria-label="Увеличить экран «Контекст для диалога»">
+            <img width="766" height="565" src="media/context.png" alt="Поле для постоянного контекста и выбор файла" loading="lazy">
+            <span class="screen-tool"><svg aria-hidden="true" class="icon"><use href="#i-expand"></use></svg></span>
+          </a>
+          <h3>Контекст для диалога</h3>
+          <p>Если вы часто задаёте вопросы про один проект, добавьте описание. При включённой настройке оно уйдёт с каждым вопросом.</p>
+        </li>
+        <li>
+          <a href="media/window.png" class="screen" aria-label="Увеличить экран «Окно и какаду»">
+            <img width="766" height="565" src="media/window.png" alt="Настройки ширины окна, размера шрифта и анимации какаду" loading="lazy">
+            <span class="screen-tool"><svg aria-hidden="true" class="icon"><use href="#i-expand"></use></svg></span>
+          </a>
+          <h3>Окно и какаду</h3>
+          <p>Настройте ширину строки и размер текста. Анимацию аватарки и прогулку по ответу можно отключить по отдельности.</p>
+        </li>
+      </ul>
+      <dialog class="lightbox" aria-labelledby="media-title">
+        <div class="lightbox-head">
+          <h3 id="media-title"></h3><button type="button" class="circle close" aria-label="Закрыть" autofocus><svg aria-hidden="true" class="icon"><use href="#i-close"></use></svg></button>
+        </div>
+        <div id="stage-media"></div>
+        <div class="caption">
+          <p id="caption"></p>
+          <div class="moves">
+            <button type="button" class="circle previous" aria-label="Предыдущий экран"><svg aria-hidden="true" class="icon"><use href="#i-prev"></use></svg></button>
+            <button type="button" class="circle next" aria-label="Следующий экран"><svg aria-hidden="true" class="icon"><use href="#i-next"></use></svg></button>
+          </div>
+        </div>
+      </dialog>
+    </section>
+    <section id="keys" class="wrap split ruled section key-section" aria-labelledby="keys-title">
+      <div>
+        <h2 id="keys-title">Горячие клавиши</h2>
+        <p class="body-lg">Нажмите сочетание один раз и отпустите. Назначения можно изменить в настройках.</p>
+        <a class="button secondary" href="media/keys.pdf" download="Полутон 4.3.4 — клавиши.pdf"><svg aria-hidden="true" class="icon"><use href="#i-download"></use></svg> Памятка на А4 <span>PDF</span></a>
+      </div>
+      <div class="key-find">
+        <label class="query js"><svg aria-hidden="true" class="icon"><use href="#i-search"></use></svg><input id="filter" autocomplete="off" type="search" aria-label="Найти команду или клавиши" placeholder="Найти команду или клавиши"></label>
+        <div class="commands">
+          <div data-group="Вопрос и диалог" data-core><span>Отправить вопрос</span><span><kbd>Ctrl</kbd> + <kbd>Enter</kbd></span></div>
+          <div data-group="Вопрос и диалог"><span>Добавить новую строку</span><span><kbd>Enter</kbd></span></div>
+          <div data-group="Вопрос и диалог"><span>Перейти в поле вопроса</span><span><kbd>Ctrl</kbd> + <kbd>L</kbd></span></div>
+          <div data-group="Вопрос и диалог"><span>Развернуть черновик</span><span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Q</kbd></span></div>
+          <div data-group="Вопрос и диалог" data-core><span>Остановить ответ</span><span><kbd>Esc</kbd></span></div>
+          <div data-group="Вопрос и диалог"><span>Сохранить диалог</span><span><kbd>Ctrl</kbd> + <kbd>S</kbd></span></div>
+          <div data-group="Вопрос и диалог"><span>Начать новый диалог</span><span><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd></span></div>
+          <div data-group="Вопрос и диалог"><span>Вернуть прерванный запрос</span><span><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>B</kbd></span></div>
+          <div data-group="Голос" data-core><span>Начать диктовку или вставить текст</span><span><kbd>Ctrl</kbd> + <kbd>F8</kbd></span></div>
+          <div data-group="Голос" data-core><span>Начать или завершить разговор</span><span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd></span></div>
+          <div data-group="Голос"><span>Открыть расшифровку</span><span><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd></span></div>
+          <div data-group="Голос"><span>Прочитать ответ вслух</span><span><kbd>Alt</kbd> + <kbd>S</kbd></span></div>
+          <div data-group="Голос"><span>Переключить автоозвучку</span><span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>X</kbd></span></div>
+          <div data-group="Изображения и документы" data-core><span>Прикрепить изображение</span><span><kbd>Ctrl</kbd> + <kbd>O</kbd></span></div>
+          <div data-group="Изображения и документы"><span>Прикрепить снимок экрана</span><span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Enter</kbd></span></div>
+          <div data-group="Изображения и документы"><span>Проверить вложения</span><span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>A</kbd></span></div>
+          <div data-group="Изображения и документы"><span>Открыть документы диалога</span><span><kbd>Ctrl</kbd> + <kbd>D</kbd></span></div>
+          <div data-group="Изображения и документы"><span>Открыть заметки</span><span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>N</kbd></span></div>
+          <div data-group="Чтение ответа"><span>Прокрутить текст</span><span><kbd>Ctrl</kbd> + <kbd>↑ / ↓</kbd></span></div>
+          <div data-group="Чтение ответа"><span>Листать ответы</span><span><kbd>Ctrl</kbd> + <kbd>← / →</kbd></span></div>
+          <div data-group="Чтение ответа"><span>Вернуться к началу ответа</span><span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>D</kbd></span></div>
+          <div data-group="Чтение ответа"><span>Свернуть или раскрыть ответ</span><span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd></span></div>
+          <div data-group="Чтение ответа"><span>Скопировать ответ</span><span><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>C</kbd></span></div>
+          <div data-group="Чтение ответа"><span>Открыть редактор кода</span><span><kbd>Ctrl</kbd> + <kbd>K</kbd></span></div>
+          <div data-group="Модели" data-core><span>Выбрать модель из списка</span><span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd></span></div>
+          <div data-group="Модели"><span>Перейти к закреплённой модели</span><span><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>1…4</kbd></span></div>
+          <div data-group="Модели"><span>Вернуться к прошлой модели</span><span><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd></span></div>
+          <div data-group="Модели"><span>Один или два запроса</span><span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Пробел</kbd></span></div>
+          <div data-group="Управление"><span>Открыть меню</span><span><kbd>F10</kbd></span></div>
+          <div data-group="Управление" data-core><span>Открыть настройки</span><span><kbd>Ctrl</kbd> + <kbd>,</kbd></span></div>
+          <div data-group="Управление"><span>Сохранить настройки в редакторе</span><span><kbd>Ctrl</kbd> + <kbd>S</kbd></span></div>
+          <div data-group="Управление"><span>Найти команду</span><span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd></span></div>
+          <div data-group="Управление"><span>Открыть записи</span><span><kbd>Ctrl</kbd> + <kbd>J</kbd></span></div>
+          <div data-group="Управление"><span>Свернуть или вернуть окно</span><span><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>H</kbd></span></div>
+          <div data-group="Управление"><span>Открыть справку</span><span><kbd>F1</kbd></span></div>
+        </div>
+        <div class="search-status" role="status"></div>
+        <button class="text-action all-keys js" type="button" aria-expanded="false">Все сочетания <svg aria-hidden="true" class="icon"><use href="#i-plus"></use></svg></button>
+      </div>
+    </section>
+    <section class="wrap ruled section split faq" id="faq" aria-labelledby="questions">
+      <h2 id="questions">Частые вопросы</h2>
+      <div class="questions">
+        <details>
+          <summary>Нужна ли подписка на ChatGPT?<svg aria-hidden="true" class="icon"><use href="#i-plus"></use></svg></summary>
+          <div><p>Для входа через ChatGPT нужен аккаунт с доступом к Codex. Можно также подключить <a href="#api">свой API</a> или <a href="#local">запустить модель на компьютере</a>. В архив не входят оплаченный доступ и ключи.</p></div>
+        </details>
+        <details>
+          <summary>Зачем нужны два запроса?<svg aria-hidden="true" class="icon"><use href="#i-plus"></use></svg></summary>
+          <div><p>Одна модель даёт короткую реплику, другая готовит подробный ответ. Вопрос, включённая история и вложения уходят обеим. Первая реплика предварительная, при уточнении сверяйтесь с полным ответом.</p><p>Для экономии лимита нажмите <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Пробел</kbd>. В режиме одного запроса отвечает модель подробного разбора. Оба назначения доступны в разделе «Модели и промпты».</p></div>
+        </details>
+        <details>
+          <summary>Как задать вопрос голосом и выключить микрофон?<svg aria-hidden="true" class="icon"><use href="#i-plus"></use></svg></summary>
+          <div><p>В пустой строке нового диалога нажмите <kbd>Ctrl</kbd> + <kbd>Enter</kbd>. Дождитесь «Слушаю», задайте вопрос и снова нажмите это сочетание. После отправки микрофон останется включённым. Чтобы завершить разговор, нажмите <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>.</p><p>Для одной фразы нажмите <kbd>Ctrl</kbd> + <kbd>F8</kbd>, продиктуйте текст и нажмите ещё раз. Проверьте текст перед отправкой. Если записываете других людей, получите их согласие.</p></div>
+        </details>
+        <details>
+          <summary>Что делать, если пропала связь?<svg aria-hidden="true" class="icon"><use href="#i-plus"></use></svg></summary>
+          <div><p>Полутон не отправляет вопрос сам после восстановления связи. Проверьте строку и нажмите <kbd>Ctrl</kbd> + <kbd>Enter</kbd>. Если часть ответа уже появилась, это же сочетание в пустой строке продолжит ответ по тексту без повторной передачи вложений.</p><p>Чтобы вернуть прерванный запрос вместе с файлами, используйте <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>B</kbd>. Сначала сохраните новый черновик, если уже начали его писать.</p></div>
+        </details>
+        <details>
+          <summary>Какие компоненты нужны для запуска?<svg aria-hidden="true" class="icon"><use href="#i-plus"></use></svg></summary>
+          <div><p>Нужна 64-разрядная Windows для процессоров x64 с поддержкой Direct3D 11. Для распознавания речи нужны библиотеки <a href="https://learn.microsoft.com/ru-ru/cpp/windows/latest-supported-vc-redist">Visual C++ x64</a> с поддержкой OpenMP, для редактора примеров — <a href="https://developer.microsoft.com/en-us/microsoft-edge/webview2/">WebView2 Runtime</a>. Отдельно ставить Rust или Python не нужно.</p><p>Если горячие клавиши не срабатывают, закройте старую версию программы и проверьте назначения в разделе «Горячие клавиши».</p></div>
+        </details>
+        <details>
+          <summary>Какие данные уходят из приложения?<svg aria-hidden="true" class="icon"><use href="#i-plus"></use></svg></summary>
+          <div><p>Речь распознаётся на компьютере. При отправке выбранная модель получает текст вопроса и подключённые материалы. Ими могут быть изображения, история диалога, постоянный контекст и фрагменты документов. Перед отправкой проверьте, что включено.</p><p>Ключ API хранится в памяти до закрытия программы. <a href="privacy/index.html">Подробнее о данных и настройках</a>.</p></div>
+        </details>
+        <details>
+          <summary>Как обновиться с предыдущей версии?<svg aria-hidden="true" class="icon"><use href="#i-plus"></use></svg></summary>
+          <div><p>Сохраните нужный диалог через <kbd>Ctrl</kbd> + <kbd>S</kbd> и закройте программу. Распакуйте новую версию в отдельную папку. При первом запуске Полутон ищет настройки в версиях 4.3.3, 4.3.2, 4.3.1 и 4.3. История останется в старом профиле, ключ API потребуется ввести заново.</p></div>
+        </details>
+      </div>
+    </section>
+    <div class="wrap ribbon">
+      <div><img width="66" height="63" src="media/mark.svg" alt=""><div><h2>Полутон для Windows</h2><p>Версия 4.3.4 · x64 · ZIP, 227 МБ</p></div></div>
+      <a class="button primary" href="https://github.com/cj-isus/poluton-app/releases/download/v4.3.4/Poluton-4.3.4-windows-x64.zip"><svg aria-hidden="true" class="icon"><use href="#i-download"></use></svg> Скачать Полутон</a>
+    </div>
+  </main>
+  <footer class="wrap footer">
+    <nav aria-label="Полезные ссылки">
+      <a href="privacy/index.html">Конфиденциальность</a><a href="https://github.com/cj-isus/poluton-app/releases/tag/v4.3.4">О выпуске <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a><a href="https://github.com/cj-isus/poluton-app">GitHub <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a>
+    </nav>
+    <a href="#top">Наверх <svg aria-hidden="true" class="icon"><use href="#i-up"></use></svg></a>
+  </footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
